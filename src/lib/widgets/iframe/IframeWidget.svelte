@@ -51,7 +51,7 @@
 	});
 </script>
 
-<article class="flex h-full min-h-[20rem] flex-col" aria-label={config.title}>
+<article class="flex h-full min-h-80 flex-col" aria-label={config.title}>
 	<div class="relative min-h-0 flex-1 bg-canvas">
 		<iframe
 			title={config.title}

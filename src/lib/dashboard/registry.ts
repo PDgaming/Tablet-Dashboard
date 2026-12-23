@@ -1,6 +1,7 @@
 import type { Component } from 'svelte';
-import ClockWidget from '#lib/widgets/clock/ClockWidget.svelte';
-import IframeWidget from '#lib/widgets/iframe/IframeWidget.svelte';
+import ClockWidget from '../widgets/clock/ClockWidget.svelte';
+import IframeWidget from '../widgets/iframe/IframeWidget.svelte';
+import SystemStats from '../widgets/sys_stat/SystemStats.svelte';
 import type { WidgetConfig, WidgetSize, WidgetType } from './types';
 
 /** A widget implementation plus the metadata the grid needs to place it. */
@@ -31,6 +32,11 @@ export const widgetRegistry: WidgetRegistry = {
 		component: IframeWidget,
 		label: 'Embedded page',
 		defaultSize: 'full'
+	},
+	sys_stat: {
+		component: SystemStats,
+		label: "System Stats",
+		defaultSize: "full"
 	}
 };
 

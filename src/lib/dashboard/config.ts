@@ -6,13 +6,21 @@ export const dashboardConfig: DashboardConfig = {
 		{
 			id: 'clock',
 			type: 'clock',
-			size: 'standard',
+			region: 'rail',
 			format: '24h'
+		},
+		{
+			id: 'system',
+			type: 'sys_stat',
+			region: 'rail',
+			baseUrl: 'http://192.168.31.135',
+			modules: [{ id: 'battery', url: '/battery-capacity' }],
+			refreshIntervalMs: 3000
 		},
 		{
 			id: 'service',
 			type: 'iframe',
-			size: 'standard',
+			region: 'main',
 			url: 'http://192.168.31.135/david',
 			title: 'Home service'
 		}

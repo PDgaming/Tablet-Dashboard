@@ -40,7 +40,7 @@
 
 	<div class="py-5">
 		<p
-			class="font-clock text-5xl leading-none font-medium tracking-tight text-ink tabular-nums sm:text-6xl lg:text-7xl"
+			class="font-clock text-5xl leading-none font-medium tracking-tight text-ink tabular-nums sm:text-6xl"
 		>
 			{formatted.time}
 		</p>
